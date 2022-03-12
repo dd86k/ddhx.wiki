@@ -1,5 +1,3 @@
-# Commands
-
 | Command | Description | Example |
 |---|---|---|
 | / | Forward search. | `/ubyte 0x70` |
